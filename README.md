@@ -105,3 +105,4 @@ MIT License - Feel free to use and modify for your projects
 
 ## contract details : 0x8A77A67F3b2e6734EBE89803A18E434f2115faD1
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c17328ce-c59b-4b5b-a63f-337667d4a2f6" />
+update
